@@ -1,0 +1,17 @@
+plan_id,plan_name,payer,plan_type,metal_tier,monthly_premium,annual_deductible,out_of_pocket_max,copay_primary,copay_specialist,coinsurance_rate
+PLN001,Blue Advantage HMO Silver,Blue Cross Blue Shield,HMO,Silver,412.50,3500,8500,30,55,0.20
+PLN002,Blue Premier PPO Gold,Blue Cross Blue Shield,PPO,Gold,548.75,1500,6000,25,45,0.15
+PLN003,UHC Choice Plus PPO,UnitedHealthcare,PPO,Silver,468.00,2800,8000,30,50,0.20
+PLN004,UHC Navigate HMO,UnitedHealthcare,HMO,Bronze,325.40,6500,9100,45,75,0.30
+PLN005,Aetna Managed Choice POS,Aetna,POS,Gold,532.20,1750,6500,25,50,0.15
+PLN006,Aetna Value EPO,Aetna,EPO,Bronze,298.90,7000,9450,50,80,0.35
+PLN007,Cigna Open Access Plus,Cigna,PPO,Gold,561.30,1200,5800,20,40,0.15
+PLN008,Cigna Connect HMO,Cigna,HMO,Silver,398.60,3200,8300,30,60,0.25
+PLN009,Humana Gold Plus HMO,Humana,HMO,Gold,505.10,1000,5500,15,40,0.10
+PLN010,Humana Value EPO,Humana,EPO,Silver,441.25,3000,8200,35,55,0.20
+PLN011,Kaiser Permanente Silver 70,Kaiser Permanente,HMO,Silver,455.00,2600,7900,30,55,0.20
+PLN012,Kaiser Permanente Gold 80,Kaiser Permanente,HMO,Gold,589.50,900,5200,20,40,0.15
+PLN013,Anthem Blue Access PPO,Anthem,PPO,Silver,472.80,2900,8100,30,50,0.20
+PLN014,Ambetter Balanced Care,Centene Ambetter,EPO,Silver,384.15,3400,8600,35,60,0.25
+PLN015,Molina Marketplace Silver,Molina Healthcare,HMO,Silver,362.40,3600,8700,35,65,0.25
+PLN016,Medicare Advantage Complete,UnitedHealthcare,HMO,N/A,164.90,500,4500,10,35,0.10

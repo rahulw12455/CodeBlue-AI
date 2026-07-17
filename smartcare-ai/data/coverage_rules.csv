@@ -1,0 +1,23 @@
+rule_id,cpt_code,procedure_name,service_category,is_covered,coverage_percentage,requires_preauth,estimated_copay,estimated_coinsurance,required_documents,annual_limit,limitations
+CR001,99395,Preventive Visit (Established Patient),Preventive Care,Yes,100,No,0,0,None required,1 per year,Covered once per calendar year for ages 18-64
+CR002,99203,New Patient Office Visit,Primary Care,Yes,80,No,30,20,Photo ID; Insurance card,Unlimited,Copay applies before deductible
+CR003,99214,Established Patient Office Visit,Primary Care,Yes,80,No,30,20,None required,Unlimited,Standard office visit copay applies
+CR004,99204,Specialist Consultation,Specialist Care,Yes,80,Yes,55,20,PCP referral; Prior authorization form,Unlimited,Referral required for HMO plans
+CR005,73721,MRI Lower Extremity (No Contrast),Diagnostic Imaging,Yes,80,Yes,0,20,Physician order; Prior authorization form,2 per year,Prior authorization required; in-network facility only
+CR006,70551,MRI Brain (No Contrast),Diagnostic Imaging,Yes,80,Yes,0,20,Physician order; Prior authorization form,2 per year,Prior authorization required; in-network facility only
+CR007,90686,Influenza Vaccine,Preventive Care,Yes,100,No,0,0,None required,1 per year,Fully covered seasonal vaccine
+CR008,11102,Skin Biopsy,Dermatology,Yes,80,No,50,20,Physician order,Unlimited,Pathology billed separately
+CR009,88305,Tissue Pathology Exam,Laboratory,Yes,80,No,0,20,Physician order,Unlimited,Coverage tied to associated procedure
+CR010,80053,Comprehensive Metabolic Panel,Laboratory,Yes,90,No,0,10,Physician order,Unlimited,In-network lab required
+CR011,83036,Hemoglobin A1c Test,Laboratory,Yes,90,No,0,10,Physician order,4 per year,Diabetic monitoring
+CR012,84443,Thyroid Stimulating Hormone Test,Laboratory,Yes,90,No,0,10,Physician order,Unlimited,In-network lab required
+CR013,80050,General Health Panel,Laboratory,Yes,85,No,0,15,Physician order,1 per year,Annual wellness panel
+CR014,93000,Electrocardiogram (ECG),Cardiology,Yes,80,No,20,20,Physician order,Unlimited,Routine ECG with interpretation
+CR015,59400,Routine Obstetric Care (Global),Maternity,Yes,85,No,0,15,Confirmation of pregnancy; Physician order,Unlimited,Global maternity package includes prenatal and delivery
+CR016,76805,Obstetric Ultrasound,Maternity,Yes,85,Yes,0,15,Physician order; Prior authorization form,3 per pregnancy,Additional scans require medical necessity review
+CR017,99421,Telehealth Visit (Online E/M),Telehealth,Yes,75,No,25,25,None required,Unlimited,Available for established patients only
+CR018,45378,Colonoscopy (Diagnostic),Gastroenterology,Yes,80,Yes,0,20,Physician order; Prior authorization form,1 per 3 years,Screening colonoscopy covered at 100 percent
+CR019,97110,Physical Therapy (Therapeutic Exercise),Rehabilitation,Yes,80,No,40,20,Physician referral; Treatment plan,30 per year,Limited to 30 visits per calendar year
+CR020,90837,Psychotherapy (60 minutes),Mental Health,Yes,70,No,30,30,None required,Unlimited,Telehealth option available
+CR021,92014,Comprehensive Eye Exam,Vision,Yes,100,No,10,0,None required,1 per year,One routine exam per year
+CR022,D1110,Adult Dental Cleaning,Dental,No,0,No,0,0,None required,0,Not covered under medical plan; see dental plan

@@ -1,0 +1,16 @@
+provider_id,first_name,last_name,specialty,npi,phone,email,clinic_name,city,state,zip,accepting_new_patients,rating,accepted_plans,available_slots,next_available
+PRV001,Sarah,Johnson,Cardiology,1487654321,617-555-0101,sarah.johnson@smartcare.example,Boston Heart Associates,Boston,MA,02115,No,4.8,PLN001;PLN002;PLN003;PLN007;PLN013,2,2026-07-20
+PRV002,Michael,Chen,Family Medicine,1487654322,415-555-0102,michael.chen@smartcare.example,Bay Area Family Health,San Francisco,CA,94103,Yes,4.6,PLN001;PLN003;PLN005;PLN006;PLN011,8,2026-07-06
+PRV003,Emily,Rodriguez,Pediatrics,1487654323,512-555-0103,emily.rodriguez@smartcare.example,Austin Children's Clinic,Austin,TX,78701,Yes,4.9,PLN002;PLN003;PLN008;PLN015,10,2026-07-07
+PRV004,David,Kim,Orthopedics,1487654324,206-555-0104,david.kim@smartcare.example,Puget Sound Ortho,Seattle,WA,98101,Yes,4.5,PLN002;PLN005;PLN007;PLN012,6,2026-07-09
+PRV005,Jessica,Williams,Dermatology,1487654325,305-555-0105,jessica.williams@smartcare.example,Miami Skin Institute,Miami,FL,33130,No,4.3,PLN001;PLN007;PLN008,1,2026-07-28
+PRV006,Robert,Martinez,Internal Medicine,1487654326,312-555-0106,robert.martinez@smartcare.example,Chicago Internal Med Group,Chicago,IL,60601,Yes,4.7,PLN001;PLN004;PLN011;PLN013,7,2026-07-08
+PRV007,Linda,Thompson,OB/GYN,1487654327,646-555-0107,linda.thompson@smartcare.example,Manhattan Women's Health,New York,NY,10016,Yes,4.8,PLN003;PLN005;PLN008;PLN009,5,2026-07-10
+PRV008,James,Anderson,Neurology,1487654328,215-555-0108,james.anderson@smartcare.example,Philadelphia Neuro Center,Philadelphia,PA,19104,No,4.4,PLN002;PLN010;PLN013,0,2026-08-03
+PRV009,Maria,Garcia,Endocrinology,1487654329,602-555-0109,maria.garcia@smartcare.example,Desert Endocrine Care,Phoenix,AZ,85004,Yes,4.6,PLN009;PLN010;PLN012,9,2026-07-06
+PRV010,William,Brown,Oncology,1487654330,713-555-0110,william.brown@smartcare.example,Houston Cancer Institute,Houston,TX,77030,Yes,4.9,PLN002;PLN012;PLN016,4,2026-07-13
+PRV011,Patricia,Davis,Psychiatry,1487654331,404-555-0111,patricia.davis@smartcare.example,Atlanta Behavioral Health,Atlanta,GA,30303,Yes,4.5,PLN006;PLN013;PLN014,6,2026-07-09
+PRV012,Christopher,Lee,Gastroenterology,1487654332,619-555-0112,christopher.lee@smartcare.example,San Diego Digestive Health,San Diego,CA,92101,No,4.2,PLN005;PLN007;PLN014,2,2026-07-24
+PRV013,Jennifer,Wilson,Family Medicine,1487654333,303-555-0113,jennifer.wilson@smartcare.example,Denver Primary Care,Denver,CO,80202,Yes,4.7,PLN003;PLN004;PLN015,8,2026-07-07
+PRV014,Daniel,Taylor,Pulmonology,1487654334,612-555-0114,daniel.taylor@smartcare.example,Twin Cities Lung Center,Minneapolis,MN,55401,Yes,4.6,PLN009;PLN010;PLN016,5,2026-07-13
+PRV015,Nancy,Moore,Ophthalmology,1487654335,503-555-0115,nancy.moore@smartcare.example,Portland Eye Care,Portland,OR,97201,Yes,4.8,PLN001;PLN002;PLN011,7,2026-07-14

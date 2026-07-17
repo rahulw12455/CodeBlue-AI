@@ -1,0 +1,19 @@
+member_id,first_name,last_name,date_of_birth,gender,email,phone,address,city,state,zip,plan_id,primary_provider_id,enrollment_date,member_status,policy_number,coverage_start,coverage_end,deductible_remaining
+MEM001,John,Smith,1985-03-12,Male,john.smith@email.example,617-555-1001,124 Beacon St,Boston,MA,02116,PLN001,PRV002,2023-01-15,Active,BCBS-100200301,2026-01-01,2026-12-31,2100.00
+MEM002,Jennifer,Davis,1978-07-22,Female,jennifer.davis@email.example,415-555-1002,455 Market St,San Francisco,CA,94105,PLN003,PRV001,2022-11-01,Active,UHC-400500601,2026-01-01,2026-12-31,950.00
+MEM003,Liam,Johnson,2015-09-05,Male,parent.johnson@email.example,512-555-1003,789 Congress Ave,Austin,TX,78704,PLN002,PRV003,2023-03-20,Active,BCBS-100200302,2026-01-01,2026-12-31,1405.00
+MEM004,Ashley,Williams,1990-12-30,Female,ashley.williams@email.example,206-555-1004,321 Pine St,Seattle,WA,98104,PLN005,PRV004,2023-02-10,Active,AET-700800901,2026-01-01,2026-12-31,0.00
+MEM005,Robert,Brown,1965-05-18,Male,robert.brown@email.example,312-555-1005,900 Michigan Ave,Chicago,IL,60611,PLN004,PRV006,2021-08-14,Active,UHC-400500602,2026-01-01,2026-12-31,5200.00
+MEM006,Emily,Jones,1988-02-14,Female,emily.jones@email.example,305-555-1006,150 Ocean Dr,Miami,FL,33139,PLN007,PRV005,2023-05-01,Active,CIG-110220331,2026-01-01,2026-12-31,610.00
+MEM007,Michael,Garcia,1972-10-09,Male,michael.garcia@email.example,415-555-1007,678 Mission St,San Francisco,CA,94103,PLN006,PRV002,2022-06-25,Active,AET-700800902,2026-01-01,2026-12-31,6820.00
+MEM008,Sarah,Miller,1995-06-27,Female,sarah.miller@email.example,646-555-1008,222 5th Ave,New York,NY,10001,PLN008,PRV007,2023-04-12,Active,CIG-110220332,2026-01-01,2026-12-31,1750.00
+MEM009,David,Wilson,1958-11-03,Male,david.wilson@email.example,215-555-1009,412 Walnut St,Philadelphia,PA,19106,PLN010,PRV008,2020-09-30,Active,HUM-550660771,2026-01-01,2026-12-31,2100.00
+MEM010,Jessica,Moore,1982-08-19,Female,jessica.moore@email.example,602-555-1010,55 Central Ave,Phoenix,AZ,85004,PLN009,PRV009,2022-12-05,Active,HUM-550660772,2026-01-01,2026-12-31,820.00
+MEM011,Christopher,Taylor,1969-04-25,Male,christopher.taylor@email.example,312-555-1011,321 State St,Chicago,IL,60604,PLN011,PRV006,2021-07-19,Active,KP-880990111,2026-01-01,2026-12-31,2600.00
+MEM012,Amanda,Anderson,1976-01-11,Female,amanda.anderson@email.example,713-555-1012,808 Fannin St,Houston,TX,77002,PLN012,PRV010,2023-01-08,Active,KP-880990112,2026-01-01,2026-12-31,300.00
+MEM013,Daniel,Thomas,1993-09-16,Male,daniel.thomas@email.example,404-555-1013,145 Peachtree St,Atlanta,GA,30303,PLN013,PRV011,2023-06-15,Active,ANTH-330440551,2026-01-01,2026-12-31,2900.00
+MEM014,Michelle,Jackson,1987-03-28,Female,michelle.jackson@email.example,619-555-1014,600 Broadway,San Diego,CA,92101,PLN014,PRV012,2022-10-22,Active,AMB-660770881,2026-01-01,2026-12-31,3400.00
+MEM015,Kevin,White,1961-12-07,Male,kevin.white@email.example,303-555-1015,910 16th St,Denver,CO,80202,PLN015,PRV013,2021-05-11,Inactive,MOL-990110221,2025-01-01,2025-12-31,3600.00
+MEM016,Laura,Harris,1980-07-04,Female,laura.harris@email.example,612-555-1016,250 Nicollet Mall,Minneapolis,MN,55401,PLN016,PRV014,2020-03-01,Active,UHC-400500603,2026-01-01,2026-12-31,120.00
+MEM017,Brian,Martin,1954-02-20,Male,brian.martin@email.example,503-555-1017,720 SW Alder St,Portland,OR,97205,PLN001,PRV015,2019-11-18,Active,BCBS-100200303,2026-01-01,2026-12-31,3500.00
+MEM018,Nicole,Lee,1998-05-13,Female,nicole.lee@email.example,415-555-1018,101 California St,San Francisco,CA,94111,PLN003,PRV002,2023-07-01,Active,UHC-400500604,2026-01-01,2026-12-31,2800.00

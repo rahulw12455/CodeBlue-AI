@@ -1,0 +1,19 @@
+appointment_id,member_id,provider_id,appointment_date,appointment_time,appointment_type,status,reason,location
+APT001,MEM001,PRV002,2026-06-10,09:00,Office Visit,Completed,Annual physical exam,Bay Area Family Health
+APT002,MEM002,PRV001,2026-06-12,10:30,Follow-up,Completed,Hypertension follow-up,Boston Heart Associates
+APT003,MEM003,PRV003,2026-06-15,14:00,Office Visit,Completed,Childhood vaccination,Austin Children's Clinic
+APT004,MEM004,PRV004,2026-06-18,11:15,Consultation,Completed,Knee pain evaluation,Puget Sound Ortho
+APT005,MEM005,PRV006,2026-06-20,08:45,Follow-up,Completed,Diabetes management,Chicago Internal Med Group
+APT006,MEM006,PRV005,2026-06-22,13:30,Office Visit,Completed,Skin lesion screening,Miami Skin Institute
+APT007,MEM007,PRV002,2026-06-25,15:00,Telehealth,Completed,Medication review,Bay Area Family Health
+APT008,MEM008,PRV007,2026-06-26,09:30,Office Visit,Completed,Prenatal checkup,Manhattan Women's Health
+APT009,MEM009,PRV008,2026-06-28,10:00,Consultation,Completed,Migraine assessment,Philadelphia Neuro Center
+APT010,MEM010,PRV009,2026-07-01,11:00,Follow-up,Completed,Thyroid function review,Desert Endocrine Care
+APT011,MEM011,PRV006,2026-07-06,09:15,Office Visit,Scheduled,Cholesterol screening,Chicago Internal Med Group
+APT012,MEM012,PRV010,2026-07-08,13:00,Consultation,Scheduled,Oncology follow-up,Houston Cancer Institute
+APT013,MEM013,PRV011,2026-07-09,16:00,Telehealth,Scheduled,Anxiety therapy session,Atlanta Behavioral Health
+APT014,MEM014,PRV012,2026-07-10,10:45,Office Visit,Scheduled,Colonoscopy consultation,San Diego Digestive Health
+APT015,MEM016,PRV014,2026-07-13,08:30,Follow-up,Scheduled,Asthma control review,Twin Cities Lung Center
+APT016,MEM017,PRV015,2026-07-14,14:30,Office Visit,Scheduled,Cataract evaluation,Portland Eye Care
+APT017,MEM018,PRV002,2026-06-30,09:45,Office Visit,Cancelled,New patient intake,Bay Area Family Health
+APT018,MEM008,PRV007,2026-07-20,10:15,Follow-up,Scheduled,Prenatal ultrasound,Manhattan Women's Health

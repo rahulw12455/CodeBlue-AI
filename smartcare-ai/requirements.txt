@@ -1,0 +1,5 @@
+# SmartCare AI dependencies (tested versions).
+streamlit>=1.40,<2
+anthropic>=0.40
+pandas>=2.0
+python-dotenv>=1.0
